@@ -6,7 +6,7 @@ The detailed HOL script is available [here](https://github.com/aleksey-stukalov/
 
 ## 6.2.1 Initialization of a New Record in Editor
 
-Override method initNewItem and set status OrderStatus.NEW to the passed order:
+initNewItem() method implementation in the OrderEdit screen:
 ```java
 @Override
 protected void initNewItem(Order item) {
@@ -17,7 +17,7 @@ protected void initNewItem(Order item) {
 
 ## 6.2.3 Adding Custom Behavior
 
-Inject the ordersDS datasource from our screen
+Inject the ordersDS datasource from the OrderBrowse screen
 ```java
 @Inject
 private CollectionDatasource<Order, UUID> ordersDs;
