@@ -17,7 +17,7 @@ protected void initNewItem(Order item) {
 
 ## 6.2.3 Adding Custom Behavior
 
-Inject the ordersDS datasource from the OrderBrowse screen
+Inject the ordersDS datasource to the OrderBrowse screen controller:
 ```java
 @Inject
 private CollectionDatasource<Order, UUID> ordersDs;
