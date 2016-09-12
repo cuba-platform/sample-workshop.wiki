@@ -1,3 +1,7 @@
+# HOL Script
+
+The detailed HOL script is available [here](https://github.com/aleksey-stukalov/workshop/blob/master/J1HOL2016-workshop.pdf).
+
 # Code Snippets
 
 ## 6.2.1 Initialization of a New Record in Editor
