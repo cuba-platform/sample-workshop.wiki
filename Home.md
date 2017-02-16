@@ -1,104 +1,62 @@
-# HOL Script
+# Step by Step Guide to the Bicycle Workshop Application
+This Hands-on-Lab covers basic and most used features of the CUBA Platform, including development approach and runtime features of the platform. It will learn you how to accelerate development of enterprise applications, taking bicycle workshop system as an example. 
+## Content
+1. [FUNCTIONAL SPECIFICATION](Functional-specification)
+1. [CREATING A NEW PROJECT](Creating-a-new-project)
+1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Defining-data-model-and-creating-the-database)
 
-The detailed HOL script is available [here](https://github.com/aleksey-stukalov/workshop/blob/master/J1HOL2016-workshop.pdf).
+      3.1 [Client Entity] (Defining-data-model-and-creating-the-database#31-client-entity)
 
-# Code Snippets
+      3.2 [Mechanic Entity] (Defining-data-model-and-creating-the-database#32-mechanic-entity)
 
-## 6.2.1 Initialization of a New Record in Editor
+      3.3 [SparePart Entity] (Defining-data-model-and-creating-the-database#33-sparepart-entity)
 
-initNewItem() method implementation in the OrderEdit screen:
-```java
-@Override
-protected void initNewItem(Order item) {
-    super.initNewItem(item);
-    item.setStatus(OrderStatus.NEW);
-}
-```
+      3.4 [OrderStatus Enum] (Defining-data-model-and-creating-the-database#34-orderstatus-enum)
 
-## 6.2.3 Adding Custom Behavior
+      3.5 [Order Entity] (Defining-data-model-and-creating-the-database#35-order-entity)
 
-Inject the ordersDS datasource to the OrderBrowse screen controller:
-```java
-@Inject
-private CollectionDatasource<Order, UUID> ordersDs;
-```
+      3.6 [Generate DB Scripts and Create the Database] (Defining-data-model-and-creating-the-database#36-generate-db-scripts-and-create-the-database)
 
-onBtnNewStatusClick() method implementation:
-```java
-public void onBtnSetNewStatusClick(Component source) {
-    Order o = ordersDs.getItem();
-    if (o != null) {
-        o.setStatus(OrderStatus.NEW);
-        ordersDs.commit();
-    }
-}
-```
+1. [AUTO-GENERATED CRUD UI](Auto-generated-CRUD-UI)
 
-onBtnSetInProgressStatusClick() method implementation:
-```java
-public void onBtnSetInProgressStatusClick(Component source) {
-    Order o = ordersDs.getItem();
-    if (o != null) {
-        o.setStatus(OrderStatus.IN_PROGRESS);
-        ordersDs.commit();
-    }
-}
-```
+      4.1 [SparePart CRUD UI](Auto-generated-CRUD-UI#41-sparepart-crud-ui)
 
-onBtnSetReadyStatusClick() method implementation:
-```java
-public void onBtnSetReadyStatusClick(Component source) {
-    Order o = ordersDs.getItem();
-    if (o != null) {
-        o.setStatus(OrderStatus.READY);
-        ordersDs.commit();
-    }
-}
-```
+      4.2 [Client CRUD UI](Auto-generated-CRUD-UI#42-client-crud-ui)
 
-## 6.3 Business Logic Development
+      4.3 [Mechanic CRUD UI](Auto-generated-CRUD-UI#43-mechanic-crud-ui)
 
-caclulateAmount() method implementation:
-```java
-@Override
-public BigDecimal calculateOrderAmount(Order order) {
-    BigDecimal amount = new BigDecimal(0);
-    if (order.getHoursSpent() != null) {
-        amount = amount.add(new BigDecimal(order.getHoursSpent())
-                .multiply(order.getMechanic().getHourlyRate()));
-    }
-    if (order.getParts() != null) {
-        for (SparePart part : order.getParts()) {
-            amount = amount.add(part.getPrice());
-        }
-    }
-    return amount;
-}
-```
+      4.4 [Order CRUD UI](Auto-generated-CRUD-UI#44-order-crud-ui)
 
-Injecting OrderService into OrderEditor:
-```java
-@Inject
-private OrderService orderService;
-```
+1. [FIRST LAUNCH](First-launch)
 
-Overriding the preCommit() method in OrderEditor:
-```java
-@Override
-protected boolean preCommit() {
-    getItem().setAmount(orderService.calculateOrderAmount(getItem()));
-    return super.preCommit();
-}
-```
+  5.1 [Generic Filter](First-launch#51-generic-filter)
+    - Client’s Orders Filter
+    - Part Specified in Order Filter
+    - Reusing Filters
+    - Editing Saved Filters and Grouping Conditions
 
-## 6.4 REST API
+  5.2 [Security Setup](First-launch#52-security-setup)
+    - Screen Permissions
+    - CRUD Permissions
+    - Attribute Permissions
+    - Role-based Security in Action
+    - Row-level Security
+      
+  5.3 [Audit](First-launch#53-audit)
 
-Login request:
-```
-http://localhost:8080/app/dispatch/api/login?u=admin&p=admin
-```
+  5.4 [First Launch Conclusion](#54-first-launch-conclusion)
 
-Request all orders, which have the NEW(10) OrderStatus:
-```
-http://localhost:8080/app/dispatch/api/query.json?e=workshop$Order&q=select+o+from+workshop$Order+o+where+o.status=10&s=[INSERT YOUR SESSION ID FROM THE RESPONSE]
-```
+1. [DEVELOPMENT BEYOND CRUD](Development-beyond-CRUD)
+
+      6.1 [Integration with IDE and Project Structure](Development-beyond-CRUD#61-integration-with-ide-and-project-structure)
+
+      6.2 [Customization of Existing Screens and Hotdeploy](Development-beyond-CRUD#62-customization-of-existing-screens-and-hot-deploy)
+    - Initialization of a New Record in Editor
+    - Adding Standard Excel Action to the Orders Browser
+    - Adding Custom Behaviour
+      
+    6.3 [Business Logic Development](Development-beyond-CRUD#63-business-logic-development)
+
+    6.4 [REST API](Development-beyond-CRUD#64-rest-api)
+
+1. [Conclusion](Conclusion)
