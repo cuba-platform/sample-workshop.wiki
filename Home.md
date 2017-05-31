@@ -5,17 +5,17 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 1. [CREATING A NEW PROJECT](Creating-a-new-project)
 1. [DEFINING DATA MODEL AND CREATING THE DATABASE](Defining-data-model-and-creating-the-database)
 
-      3.1 [Client Entity] (Defining-data-model-and-creating-the-database#31-client-entity)
+      3.1 [Client Entity](Defining-data-model-and-creating-the-database#31-client-entity)
 
-      3.2 [Mechanic Entity] (Defining-data-model-and-creating-the-database#32-mechanic-entity)
+      3.2 [Mechanic Entity](Defining-data-model-and-creating-the-database#32-mechanic-entity)
 
-      3.3 [SparePart Entity] (Defining-data-model-and-creating-the-database#33-sparepart-entity)
+      3.3 [SparePart Entity](Defining-data-model-and-creating-the-database#33-sparepart-entity)
 
-      3.4 [OrderStatus Enum] (Defining-data-model-and-creating-the-database#34-orderstatus-enum)
+      3.4 [OrderStatus Enum](Defining-data-model-and-creating-the-database#34-orderstatus-enum)
 
-      3.5 [Order Entity] (Defining-data-model-and-creating-the-database#35-order-entity)
+      3.5 [Order Entity](Defining-data-model-and-creating-the-database#35-order-entity)
 
-      3.6 [Generate DB Scripts and Create the Database] (Defining-data-model-and-creating-the-database#36-generate-db-scripts-and-create-the-database)
+      3.6 [Generate DB Scripts and Create the Database](Defining-data-model-and-creating-the-database#36-generate-db-scripts-and-create-the-database)
 
 1. [AUTO-GENERATED CRUD UI](Auto-generated-CRUD-UI)
 
