@@ -8,7 +8,7 @@
     * Fill up the **Project name** field: _**workshop**_
     * Complete the step by clicking **OK**
 
- ![Create new project in Studio] (https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/3_CREATING_A_NEW_PROJECT.png)
+ ![Create new project in Studio](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/3_CREATING_A_NEW_PROJECT.png)
 
 3. Now we will set up global properties of the project. Press Edit on the Project Properties panel and check the following parameters:
     * **Java IDE**: _**IntelliJ IDEA**_ to be checked
