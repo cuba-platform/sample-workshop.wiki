@@ -40,7 +40,7 @@
 
       6.1 [Integration with IDE and Project Structure](Development-beyond-CRUD#61-integration-with-ide-and-project-structure)
 
-      6.2 [Customization of Existing Screens and Hotdeploy](Development-beyond-CRUD#62-customization-of-existing-screens-and-hot-deploy)
+      6.2 [Customization of Existing Screens and Hot Deploy](Development-beyond-CRUD#62-customization-of-existing-screens-and-hot-deploy)
 
       6.3 [Business Logic Development](Development-beyond-CRUD#63-business-logic-development)
       
