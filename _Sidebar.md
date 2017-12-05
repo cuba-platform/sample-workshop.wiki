@@ -1,4 +1,4 @@
-[Home](https://github.com/gerlandiya/workshop/wiki/)
+[Home](https://github.com/aleksey-stukalov/workshop/wiki)
 
 1. [FUNCTIONAL SPECIFICATION](Functional-specification)
 1. [CREATING A NEW PROJECT](Creating-a-new-project)
