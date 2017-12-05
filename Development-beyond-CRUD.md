@@ -335,3 +335,5 @@ var oauthToken = null;
  ![Login successful](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/68_DEVELOPMENT_BEYOND_CRUD.png)
 
  That was the last requirement from the functional specification. Now the system is ready for production!
+
+[finish →](Conclusion)
