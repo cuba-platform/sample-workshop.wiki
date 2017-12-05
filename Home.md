@@ -59,4 +59,4 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 
     6.4 [REST API](Development-beyond-CRUD#64-rest-api)
 
-1. [Conclusion](Conclusion)
+7. [Conclusion](Conclusion)
