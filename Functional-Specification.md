@@ -9,3 +9,5 @@ The application should meet the following requirements:
 Data model is shown in the picture below:
 
 ![Data model](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/1_FUNCTIONAL_SPECIFICATION.png)
+
+[next →](Creating-a-New-Project)
