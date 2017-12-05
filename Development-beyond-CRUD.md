@@ -2,7 +2,7 @@
 
 Let’s have a look how our project looks from inside. Keep your application up and running and follow the steps:
 
- 1. Launch IntelliJ IDEA. The IDE should be up and running to enable integration with the CUBA Studio. If you don’t have the CUBA Plugin installed, please install it, cause it is used as a communication bridge between the Studio and IDE
+ 1. Launch IntelliJ IDEA. The IDE should be up and running to enable [integration](https://doc.cuba-platform.com/manual-latest/ide_integration.html) with the CUBA Studio. If you don’t have the CUBA Plugin installed, please install it, cause it is used as a communication bridge between the Studio and IDE
 
  2. Go to the **Project properties** section in Studio.
 
@@ -10,7 +10,7 @@ Let’s have a look how our project looks from inside. Keep your application up 
 
  ![IDE button in Studio](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/55_DEVELOPMENT_BEYOND_CRUD.png)
 
- 3. Move to the IDE and press **Alt+1** to see the project structure. By default, any project consists of 4 modules: **global, core, web, gui**.
+ 3. Move to the IDE and press **Alt+1** to see the project structure. By default, any project consists of 4 [modules](https://doc.cuba-platform.com/manual-latest/app_modules.html): **global, core, web, gui**.
 
  * **global** - data model classes
  * **core** - middle tier services
@@ -59,7 +59,7 @@ In this chapter we will polish our Orders browser and editor by adding logic int
 
 ### 6.2.2 Adding Standard Excel Action to the Orders Browser
 
-The standard screens contain **Create**, **Edit**, and **Remove** actions by default. Let’s add an action to export the order list to Excel, which is also a standard action you can use out of the box. You can follow the [link](https://doc.cuba-platform.com/manual-6.2/list_actions.html) to learn more about standard actions.
+The standard screens contain **Create**, **Edit**, and **Remove** [actions](https://doc.cuba-platform.com/manual-latest/gui_Action.html) by default. Let’s add an action to export the order list to Excel, which is also a [standard action](https://doc.cuba-platform.com/manual-latest/list_actions.html) you can use out of the box. You can follow the [link](https://doc.cuba-platform.com/manual-6.2/list_actions.html) to learn more about standard actions.
 
  1. Open the **order-browse.xml** screen in the Studio
 
@@ -129,7 +129,7 @@ Our mechanics are yelling that it’s too annoying to go to the Order editor eve
 
 ## 6.3 Business Logic Development
 
-As the next step, let’s add business logic to our system to calculate the order price when we save it in the edit screen. The amount will be based on the spare parts price and time spent by the mechanic.
+As the next step, let’s add [business logic](https://doc.cuba-platform.com/manual-latest/business_logic_recipes.html) to our system to calculate the order price when we save it in the edit screen. The amount will be based on the spare parts price and time spent by the mechanic.
 
  1. To use mechanic hourly rate and prices for parts, we’ll need to load this attribute, so we need to add it to the **order-view**. In order to change the view switch to the Studio, open the Entities section of the Studio navigation panel, select the **order-view** item and click **Edit**
 
@@ -145,7 +145,7 @@ As the next step, let’s add business logic to our system to calculate the orde
 
  6. Change the last part of Interface name to _**OrderService**_
 
- 7. Click **OK**. The interface will be located in the global module, its implementation - in the core module. The service will be available for invocation for all clients that are connected to the middle tier of our application (web-client, portal, mobile clients or integration with third-party applications)
+ 7. Click **OK**. The interface will be located in the global module, its implementation - in the core module. The [service](https://doc.cuba-platform.com/manual-latest/services.html) will be available for invocation for all clients that are connected to the middle tier of our application (web-client, portal, mobile clients or integration with third-party applications)
 
  8. Select the **OrderService** item in the navigation panel
 
@@ -229,7 +229,7 @@ As the next step, let’s add business logic to our system to calculate the orde
 
 ## 6.4 REST API
 
-Often enterprise systems have more than one client. In our example, we have web client for our back office staff. In the future, we could come with an idea of having a portal and/or a mobile application for our customers. For this purpose, CUBA provides developers with the generic REST API.
+Often enterprise systems have more than one client. In our example, we have web client for our back office staff. In the future, we could come with an idea of having a portal and/or a mobile application for our customers. For this purpose, CUBA provides developers with the [generic REST API](https://doc.cuba-platform.com/manual-latest/rest_api_v2.html).
 
 REST API is enabled by default in the web client, thus we can use it right now for a simple web page that will show the list of recent orders for a logged in user.
 
