@@ -32,17 +32,17 @@ According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechani
 
  ![Client instance name](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/8_CREATING_DATA_MODEL.png)
 
-12. Clicking the SOURCE and DDL PREVIEW tabs you can find your Entity bean implementation annotated with the javax.persistence annotations and SQL script for creating the corresponding table
+12. Clicking the SOURCE and DDL PREVIEW tabs you can find your Entity bean implementation annotated with the `javax.persistence` annotations and SQL script for creating the corresponding table
 
 13. Click **OK** in the right-top corner of the entity designer screen to save the entity
 
-## 3.2 Mechanic entity
+## 3.2 Mechanic Entity
 
 1. Create a **New entity** with **Class name**: _**Mechanic**_ and click OK
 
 2. Click the New button under the Attributes table. 
 
- Mechanic will be a system user, let’s add the user attribute with a link to the User entity. The User entity is a standard entity storing system users in the CUBA Platform.
+ `Mechanic` will be a system user, let’s add the user attribute with a link to the User entity. The User entity is a standard entity storing system users in the CUBA Platform.
 
 3. Fill up the **Create attribute** form as following and click OK
 
@@ -176,7 +176,7 @@ The last missing entity of our data model is Order.
 
 ## 3.6 Generate DB Scripts and Create the Database
 
-1. Click the **Generate DB scripts** link In the bottom of the **DATA MODEL** section; the CUBA Studio will generate a script to create tables and constraints
+1. Click the **Generate DB scripts** at the bottom of the **DATA MODEL** section; the CUBA Studio will generate a script to create tables and constraints
 
 2. Click **Save and close** and the Studio will save the scripts into a special directory of our project, so we will be able to access them if needed
 
