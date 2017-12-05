@@ -29,22 +29,22 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
 
 1. [FIRST LAUNCH](First-launch)
 
-  5.1 [Generic Filter](First-launch#51-generic-filter)
-    - Client’s Orders Filter
-    - Part Specified in Order Filter
-    - Reusing Filters
-    - Editing Saved Filters and Grouping Conditions
+      5.1 [Generic Filter](First-launch#51-generic-filter)
+      - Client’s Orders Filter
+      - Part Specified in Order Filter
+      - Reusing Filters
+      - Editing Saved Filters and Grouping Conditions
 
-  5.2 [Security Setup](First-launch#52-security-setup)
-    - Screen Permissions
-    - CRUD Permissions
-    - Attribute Permissions
-    - Role-based Security in Action
-    - Row-level Security
+      5.2 [Security Setup](First-launch#52-security-setup)
+      - Screen Permissions
+      - CRUD Permissions
+      - Attribute Permissions
+      - Role-based Security in Action
+      - Row-level Security
       
-  5.3 [Audit](First-launch#53-audit)
+      5.3 [Audit](First-launch#53-audit)
 
-  5.4 [First Launch Conclusion](#54-first-launch-conclusion)
+      5.4 [First Launch Conclusion](#54-first-launch-conclusion)
 
 1. [DEVELOPMENT BEYOND CRUD](Development-beyond-CRUD)
 
@@ -55,8 +55,8 @@ This Hands-on-Lab covers basic and most used features of the CUBA Platform, incl
     - Adding Standard Excel Action to the Orders Browser
     - Adding Custom Behaviour
       
-    6.3 [Business Logic Development](Development-beyond-CRUD#63-business-logic-development)
+      6.3 [Business Logic Development](Development-beyond-CRUD#63-business-logic-development)
 
-    6.4 [REST API](Development-beyond-CRUD#64-rest-api)
+      6.4 [REST API](Development-beyond-CRUD#64-rest-api)
 
-7. [Conclusion](Conclusion)
+1. [Conclusion](Conclusion)
