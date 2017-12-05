@@ -46,7 +46,7 @@ Our CRUD application is ready, so we have successfully completed items 1-3 of th
 
 ## 5.1 Generic Filter
 
-Now let’s examine how data filter works. The CUBA generic filter enables you to filter data by all the fields of the screen main entity, all the entities it refers to as well as their fields. It also gives you the ability to create custom filtering rules based on JPQL queries and to save them for repeated use.
+Now let’s examine how data filter works. The CUBA [generic filter](https://doc.cuba-platform.com/manual-latest/gui_Filter.html) enables you to filter data by all the fields of the screen main entity, all the entities it refers to as well as their fields. It also gives you the ability to create custom filtering rules based on JPQL queries and to save them for repeated use.
 
 Create one more order with the following parameters:
 
@@ -193,7 +193,7 @@ _Part Specified in Order = ?_ AND (_Status_ = NEW OR _Status_ is not set).
 
 ## 5.2 Security Setup
 
-The platform has built-in functionality to manage users and access rights. This functionality is available from the Administration menu. The CUBA platform security model is role-based and controls CRUD permissions for entities, attributes, menu items and screen components and supports custom access restrictions. All security settings can be configured at runtime. There is also an additional facility to control row level access.
+The platform has [built-in functionality](https://doc.cuba-platform.com/manual-latest/security_subsystem.html) to manage users and access rights. This functionality is available from the Administration menu. The CUBA platform security model is role-based and controls CRUD permissions for entities, attributes, menu items and screen components and supports custom access restrictions. All security settings can be configured at runtime. There is also an additional facility to control row level access.
 
 We need a role for mechanics in our application. A Mechanic will be able to modify an order and specify the number of hours they spent, and add or remove spare parts. The Mechanic role will have limited administrative functions. Only admin will be allowed to create orders, clients and spare parts.
 
@@ -207,7 +207,7 @@ We need a role for mechanics in our application. A Mechanic will be able to modi
 
 ### 5.2.1 Screen Permissions
 
-We want to restrict access to the Administration screens for all Mechanic users, so let’s forbid the Administration menu item. Also, mechanics don’t need access to the mechanics and clients browsers, let’s forbid the corresponding screens too.
+We want to [restrict access](https://doc.cuba-platform.com/manual-latest/roles.html) to the Administration screens for all Mechanic users, so let’s forbid the Administration menu item. Also, mechanics don’t need access to the mechanics and clients browsers, let’s forbid the corresponding screens too.
 
  1. Select the **Administration** row in the Screens table
 
@@ -232,6 +232,7 @@ As it has already been mentioned we want a mechanic only allow read access to cl
  4. Forbid only **create** and **delete** operations for the **Order** entity
 
 ### 5.2.3 Attribute Permissions
+
 On attribute level we don’t want to allow a mechanic to set values for the client, mechanic and description attributes; also we would like to hide the amount field from them.
 
  1. Open the **Attributes** tab
@@ -266,7 +267,7 @@ Let’s apply the mechanic role to a new user and take a look at the application
 
  8. Let’s exit the application by clicking the **top-right door button** of the screen
 
- 9. Login under the new user Login: _**jack**_, Password: _**qwe**_ 
+ 9. Login with the new user Login: _**jack**_, Password: _**qwe**_ 
 
  10. The Administration menu item is hidden as well as Mechanics and Clients browsers; 
 
@@ -278,7 +279,7 @@ Let’s apply the mechanic role to a new user and take a look at the application
 
 ### 5.2.5 Row-level Security
 
-The CUBA Platform Security subsystem allows you to control and restrict access to the level of records using the **access group** mechanism. For example, we want to restrict access to our mechanics to see only orders that were assigned to them.
+The CUBA Platform Security subsystem allows you to control and restrict access to the level of records using the [**access groups**](https://doc.cuba-platform.com/manual-latest/groups.html) mechanism. For example, we want to restrict access to our mechanics to see only orders that were assigned to them.
 
  1. **Log out** from the system and **login** under administrator (**Login: _admin_; Password: _admin_**)
 
@@ -353,7 +354,7 @@ _{E}.mechanic.user.id = 'NULL'_. We will need to tune it a bit.
 
 ## 5.3 Audit
 
-There is a requirement in our functional specification to track critical data changes. CUBA Platform has a built-in mechanism to track entity changes, which you can configure to track operations with critical system data.
+There is a requirement in our functional specification to track critical data changes. CUBA Platform has a built-in mechanism to [track entity changes](https://doc.cuba-platform.com/manual-latest/entity_log.html), which you can configure to track operations with critical system data.
 
 Keeping track of our application, it happens when one day someone has accidentally erased the order description. It is not appropriate to call the client on the phone, apologise and ask them to repeat the what needs to be done. Let’s see how this can be avoided.
 
