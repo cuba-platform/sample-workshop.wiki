@@ -300,7 +300,7 @@ The CUBA Platform Security subsystem allows you to control and restrict access t
 
  9. We can define what operation type we want to assign restriction to. Keep **Operation Type: _Read_**
  
- 10. For some operation types it is not possible to perform check on the database level, e.g. delete and update operations. For this reason there are three **Check Types** implemented in the platform: _Check in database_ (using JPQL), _Check in memory_ (using Groovy script; the only option for Create, Update, Delete, All operation types) and _Check in database and in memory_ (using both JPQL and Groovy). In our example we will use the _**Check in database**_ check type
+ 10. For some operation types it is not possible to perform check at the database level, e.g. delete and update operations. For this reason there are three **Check Types** implemented in the platform: _Check in database_ (using JPQL), _Check in memory_ (using Groovy script; the only option for Create, Update, Delete, All operation types) and _Check in database and in memory_ (using both JPQL and Groovy). In our example, we will use the _**Check in database**_ check type
  
  11. For the _Check in database_ check type you can specify a JPQL query in the same way as we did for custom conditions in the generic filter. Click the **Constraint Wizard** link
 
@@ -317,7 +317,7 @@ _{E}.mechanic.user.id = 'NULL'_. We will need to tune it a bit.
 
  15. Click the question mark located in the top-right corner of the Where Clause filed to see what predefined constants can be used here
  
- 16. We need ID of the current user to compare with the mechanic’s user id. So, change _'NULL'_ to _:session$userId_. Finally you should have the following code: 
+ 16. We need the ID of the current user to compare with the mechanic’s user id. So, change _'NULL'_ to _:session$userId_. Finally, you should have the following code: 
 
  _**{E}.mechanic.user.id = :session$userId**_
  
@@ -398,5 +398,4 @@ While spending short time exploring the CUBA Platform and its features we have a
 
  Note that we didn’t even type any line of source code, everything has been provided by the platform or scaffolded by the Studio. Let’s move forward towards business logic.
 
-
-
+[next →](Development-beyond-CRUD)
