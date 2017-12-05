@@ -18,3 +18,5 @@
   ![Project properties](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/4_CREATING_A_NEW_PROJECT.png)
 
  Now our project is properly configured and everything is ready to start working on the data model.
+
+[next →](Defining-Data-Model-and-Creating-the-Database)
