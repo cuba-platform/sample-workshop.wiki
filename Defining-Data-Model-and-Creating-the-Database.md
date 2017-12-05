@@ -187,3 +187,5 @@ The last missing entity of our data model is Order.
  ![Run - Create database](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/15_CREATING_DATA_MODEL.png)
 
 4. The CUBA Studio warns us that the old DB will be deleted, click **OK**
+
+[next →](Auto-generated-CRUD-UI)
