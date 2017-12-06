@@ -1,6 +1,6 @@
 According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechanic**_, _**SparePart**_ and _**Order**_ and one enumeration _**OrderStatus**_.
 
- ![Data model](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/5_DATA_MODEL.png)
+ ![Data model](https://github.com/cuba-platform/workshop/blob/master/screenshots/5_DATA_MODEL.png)
 
 ## 3.1 Client Entity
 
@@ -10,7 +10,7 @@ According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechani
 
 3. Click **OK**
 
- ![Create Client entity](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/6_CREATING_DATA_MODEL.png)
+ ![Create Client entity](https://github.com/cuba-platform/workshop/blob/master/screenshots/6_CREATING_DATA_MODEL.png)
 
 4. Click the **New** button under the **Attributes** table
 
@@ -20,7 +20,7 @@ According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechani
 
 7. Click **Add**
 
- ![Create name attribute](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/7_CREATING_DATA_MODEL.png)
+ ![Create name attribute](https://github.com/cuba-platform/workshop/blob/master/screenshots/7_CREATING_DATA_MODEL.png)
 
 8. Repeat steps 4-7 to create _**phoneNumber**_ as a **mandatory string** attribute with the **length of 20** and flagged as **unique**
 
@@ -30,7 +30,7 @@ According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechani
 
 11. Select _**name**_ and _**phoneNumber**_ fields one by one
 
- ![Client instance name](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/8_CREATING_DATA_MODEL.png)
+ ![Client instance name](https://github.com/cuba-platform/workshop/blob/master/screenshots/8_CREATING_DATA_MODEL.png)
 
 12. Clicking the SOURCE and DDL PREVIEW tabs you can find your Entity bean implementation annotated with the `javax.persistence` annotations and SQL script for creating the corresponding table
 
@@ -52,7 +52,7 @@ According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechani
  *  **Cardinality: _MANY_TO_ONE_**
  *  **Mandatory: _Yes_**
 
- ![Create user attribute](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/9_CREATING_DATA_MODEL.png)
+ ![Create user attribute](https://github.com/cuba-platform/workshop/blob/master/screenshots/9_CREATING_DATA_MODEL.png)
 
  Studio has generated the name of the association column in the DB automatically. 
 
@@ -67,7 +67,7 @@ According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechani
 
 6. Check that your _Mechanic_ entity corresponds to the picture below and click **OK**
 
- ![Mechanic entity](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/10_CREATING_DATA_MODEL.png)
+ ![Mechanic entity](https://github.com/cuba-platform/workshop/blob/master/screenshots/10_CREATING_DATA_MODEL.png)
 
 ## 3.3 SparePart Entity
 
@@ -96,7 +96,7 @@ According to the ER diagram, we will create 4 entities: _**Client**_, _**Mechani
 
 6. Check that that your SparePart entity corresponds to the picture below and click **OK**
 
- ![SparePart entity](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/11_CREATING_DATA_MODEL.png)
+ ![SparePart entity](https://github.com/cuba-platform/workshop/blob/master/screenshots/11_CREATING_DATA_MODEL.png)
 
 ## 3.4 OrderStatus Enum
 
@@ -113,7 +113,7 @@ For the Order entity, we’ll need to create the OrderStatus enum first. The sta
 
 4. Check that your **_OrderStatus_** enum corresponds to the picture below and click **OK**. Similar to entities, we can check the generated Java code in the Source tab.
 
- ![OrderStatus enum](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/12_CREATING_DATA_MODEL.png)
+ ![OrderStatus enum](https://github.com/cuba-platform/workshop/blob/master/screenshots/12_CREATING_DATA_MODEL.png)
 
 ## 3.5 Order Entity
 
@@ -172,7 +172,7 @@ The last missing entity of our data model is Order.
 
 10. Check that that your Order entity corresponds to the picture below and click **OK**
 
- ![Order entity](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/13_CREATING_DATA_MODEL.png)
+ ![Order entity](https://github.com/cuba-platform/workshop/blob/master/screenshots/13_CREATING_DATA_MODEL.png)
 
 ## 3.6 Generate DB Scripts and Create the Database
 
@@ -180,11 +180,11 @@ The last missing entity of our data model is Order.
 
 2. Click **Save and close** and the Studio will save the scripts into a special directory of our project, so we will be able to access them if needed
 
- ![DB scripts](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/14_CREATING_DATA_MODEL.png)
+ ![DB scripts](https://github.com/cuba-platform/workshop/blob/master/screenshots/14_CREATING_DATA_MODEL.png)
 
 3. Invoke the **Run — Create database** action from the menu to create a database
 
- ![Run - Create database](https://github.com/aleksey-stukalov/workshop/blob/master/screenshots/15_CREATING_DATA_MODEL.png)
+ ![Run - Create database](https://github.com/cuba-platform/workshop/blob/master/screenshots/15_CREATING_DATA_MODEL.png)
 
 4. The CUBA Studio warns us that the old DB will be deleted, click **OK**
 
