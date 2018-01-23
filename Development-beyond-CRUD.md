@@ -160,7 +160,7 @@ As the next step, let’s add [business logic](https://doc.cuba-platform.com/man
  ```
  11. Go to OrderServiceBean using the green navigation icon at the left
  
- ![OrderServiceBean ](https://github.com/gerlandiya/workshop/blob/master/screenshots/64_DEVELOPMENT_BEYOND_CRUD.png)
+ ![OrderServiceBean](https://github.com/gerlandiya/workshop/blob/master/screenshots/64_DEVELOPMENT_BEYOND_CRUD.png)
  
  12. Implement the _caclulateAmount_ method
 
