@@ -10,7 +10,7 @@ Under CRUD or standard UI we understand screens that allow you to browse the lis
 
  3. Click **Generic UI screen**
 
- ![Create screens for SparePart CRUD](https://github.com/cuba-platform/workshop/blob/master/screenshots/16_CRUD_UI.png)
+ ![Create screens for SparePart CRUD](https://github.com/cuba-platform/workshop/blob/master/screenshots/16_1_CRUD_UI.png)
 
  4. **GENERIC UI TEMPLATES** screen appears. It allows you to specify where to place the screens in the project, what menu item to be used to access the browser screen, should it be a single combined screen for all operations or two separate screens to read the list and create, update and delete an instance.
 
