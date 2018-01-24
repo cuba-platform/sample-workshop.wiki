@@ -87,7 +87,7 @@ The standard screens contain **Create**, **Edit**, and **Remove** [actions](http
  
  11. Click **Excel** to export your orders to an XSL file
 
-6.2.3 Adding Custom Behaviour
+### 6.2.3 Adding Custom Behaviour
 
 Our mechanics are yelling that it’s too annoying to go to the Order editor every time they want to change the order status. They would like to click a button and set the corresponding status from the browser.
 
