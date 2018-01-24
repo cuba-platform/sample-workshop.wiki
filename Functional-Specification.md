@@ -6,6 +6,7 @@ The application should meet the following requirements:
  1. Control security permissions for screens, CRUD operations and attributes of records
  1. Perform Audit of critical data changes
  1. Provide API for a mobile client to place an order
+
 Data model is shown in the picture below:
 
 ![Data model](https://github.com/cuba-platform/workshop/blob/master/screenshots/1_FUNCTIONAL_SPECIFICATION.png)
