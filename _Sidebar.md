@@ -1,4 +1,4 @@
-[Home](https://github.com/cuba-platform/workshop/wiki)
+[Home](https://github.com/oshiryaeva/sample-workshop-screenshots/wiki)
 
 1. [FUNCTIONAL SPECIFICATION](Functional-specification)
 1. [CREATING A NEW PROJECT](Creating-a-new-project)
