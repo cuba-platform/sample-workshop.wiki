@@ -9,6 +9,6 @@ The application should meet the following requirements:
 
 Data model is shown in the picture below:
 
-![Data model](./screenshots/blob/master/screenshots/1_FUNCTIONAL_SPECIFICATION.png)
+![Data model](./screenshots/1_FUNCTIONAL_SPECIFICATION.png)
 
 [next →](Creating-a-New-Project)
