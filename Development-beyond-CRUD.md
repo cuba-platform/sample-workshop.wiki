@@ -8,7 +8,7 @@ Let’s have a look how our project looks from inside. Keep your application up 
 
  3. Click the **IDE** button. The Studio will generate project files and open the project in the IDE
 
- ![IDE button in Studio](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/55_DEVELOPMENT_BEYOND_CRUD.png)
+ ![IDE button in Studio](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/55_DEVELOPMENT_BEYOND_CRUD.png)
 
  3. Move to the IDE and press **Alt+1** to see the project structure. By default, any project consists of 4 [modules](https://doc.cuba-platform.com/manual-latest/app_modules.html): **global, core, web, gui**.
 
@@ -17,7 +17,7 @@ Let’s have a look how our project looks from inside. Keep your application up 
  * **gui** - common component interfaces; screens and components for both Web and Desktop clients and
  * **web** - screens and components for Web client
 
- ![Project modules](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/56_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Project modules](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/56_DEVELOPMENT_BEYOND_CRUD.png)
 
 ## 6.2 Customization of Existing Screens and Hot deploy
 
@@ -35,7 +35,7 @@ In this chapter we will polish our Orders browser and editor by adding logic int
 
  4. Hold **Ctrl** button and click on **OrderEdit** in class attribute of the XML descriptor to navigate to its implementation
 
- ![order-edit.xml](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/57_DEVELOPMENT_BEYOND_CRUD.png)
+ ![order-edit.xml](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/57_DEVELOPMENT_BEYOND_CRUD.png)
 
  5. Override method _**initNewItem**_ and set status _**OrderStatus.NEW**_ to the passed order:
  
@@ -55,7 +55,7 @@ In this chapter we will polish our Orders browser and editor by adding logic int
  
  8. We see our changes, although we haven’t restarted the server. The CUBA Studio automatically detects and the hot-deploys changes, except for the data model, which saves a lot of time while UI development and business logic development
  
- ![Order editor](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/58_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Order editor](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/58_DEVELOPMENT_BEYOND_CRUD.png)
 
 ### 6.2.2 Adding Standard Excel Action to the Orders Browser
 
@@ -73,7 +73,7 @@ The standard screens contain **Create**, **Edit**, and **Remove** [actions](http
 
  6. Click **OK**
 
- ![Adding Standard Excel Action to the Orders Browser](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/59_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Adding Standard Excel Action to the Orders Browser](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/59_DEVELOPMENT_BEYOND_CRUD.png)
 
  7. Add a new button to the button panel (**drag and drop** it from the components palette into the hierarchy of components)
 
@@ -81,7 +81,7 @@ The standard screens contain **Create**, **Edit**, and **Remove** [actions](http
 
  9. Save the screen by clicking **OK** in the top-right corner
 
- ![Adding Standard Excel Action to the Orders Browser](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/60_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Adding Standard Excel Action to the Orders Browser](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/60_DEVELOPMENT_BEYOND_CRUD.png)
 
  10. Let’s use the magic of hot deploy once again. **Open/Reopen** the Orders screen
  
@@ -102,7 +102,7 @@ Our mechanics are yelling that it’s too annoying to go to the Order editor eve
 
  4. Click the **[>>]** button on the right side of the invoke field
 
- ![Adding Custom Behaviour](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/61_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Adding Custom Behaviour](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/61_DEVELOPMENT_BEYOND_CRUD.png)
 
  5. The Studio will generate a method, that will be called on button click. Press **Ctrl+I** to save the changes and open the screen controller in your IDE
 
@@ -137,7 +137,7 @@ As the next step, let’s add [business logic](https://doc.cuba-platform.com/man
 
  3. Click **OK** to save the view. From now we will have access to the _**hourlyRate**_ and _**price**_ attributes from the orders screens (editor and browser)
 
- ![Business Logic Development](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/62_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Business Logic Development](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/62_DEVELOPMENT_BEYOND_CRUD.png)
 
  4. Go to the **MIDDLEWARE** section in the Studio
 
@@ -151,7 +151,7 @@ As the next step, let’s add [business logic](https://doc.cuba-platform.com/man
 
  9. Click **IDE**
  
- ![Adding service](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/63_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Adding service](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/63_DEVELOPMENT_BEYOND_CRUD.png)
 
  10. In the Intellij IDEA, we’ll see the service interface, let’s add the amount calculation method to it:
 
@@ -160,7 +160,7 @@ As the next step, let’s add [business logic](https://doc.cuba-platform.com/man
  ```
  11. Go to OrderServiceBean using the green navigation icon at the left
  
- ![OrderServiceBean](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/64_DEVELOPMENT_BEYOND_CRUD.png)
+ ![OrderServiceBean](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/64_DEVELOPMENT_BEYOND_CRUD.png)
  
  12. Implement the _caclulateAmount_ method
 
@@ -223,7 +223,7 @@ As the next step, let’s add [business logic](https://doc.cuba-platform.com/man
  
  24. We can see a newly calculated value of the amount in the table
 
- ![Order amount calculated](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/65_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Order amount calculated](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/65_DEVELOPMENT_BEYOND_CRUD.png)
 
  Now we can automatically calculate the price based on spare parts used and time elapsed as it was mentioned in our functional specification!
 
@@ -239,11 +239,11 @@ Our page will consist of login form and list of recent orders.
 
  2. Add _jquery-3.1.1.min.js_ and _bootstrap.min.css_ prerequisites.
 
- ![VAADIN folder](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/66_DEVELOPMENT_BEYOND_CRUD.png)
+ ![VAADIN folder](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/66_DEVELOPMENT_BEYOND_CRUD.png)
 
  3. Let’s implement our page:
 
- ![Login screen](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/67_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Login screen](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/67_DEVELOPMENT_BEYOND_CRUD.png)
  
 Our HTML form will consist of 2 fields: login and password. We will send login request to REST API on Submit button click:
 
@@ -332,7 +332,7 @@ var oauthToken = null;
  
  And if we try to log in using default login: admin and password: admin we will see our orders list:
 
- ![Login successful](https://github.com/oshiryaeva/sample-workshop-screenshots/blob/master/screenshots/68_DEVELOPMENT_BEYOND_CRUD.png)
+ ![Login successful](https://github.com/cuba-platform/sample-workshop/wiki/screenshots/blob/master/screenshots/68_DEVELOPMENT_BEYOND_CRUD.png)
 
  That was the last requirement from the functional specification. Now the system is ready for production!
 
