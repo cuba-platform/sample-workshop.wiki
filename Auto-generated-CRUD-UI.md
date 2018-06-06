@@ -10,7 +10,7 @@ Under CRUD or standard UI we understand screens that allow you to browse the lis
 
  3. Click **Generic UI screen**
 
- ![Create screens for SparePart CRUD](./screenshots/blob/master/screenshots/16_1_CRUD_UI.png)
+ ![Create screens for SparePart CRUD](./screenshots/16_1_CRUD_UI.png)
 
  4. **GENERIC UI TEMPLATES** screen appears. It allows you to specify where to place the screens in the project, what menu item to be used to access the browser screen, should it be a single combined screen for all operations or two separate screens to read the list and create, update and delete an instance.
 
@@ -18,16 +18,16 @@ Under CRUD or standard UI we understand screens that allow you to browse the lis
 
  6. Select **Entity editor**, keep the default values and click **Create**.
 
- ![Standard screens for SparePart CRUD](./screenshots/blob/master/screenshots/17_CRUD_UI.png)
+ ![Standard screens for SparePart CRUD](./screenshots/17_CRUD_UI.png)
 
  7. The studio has generated separate screens: browser and editor. You can pick one of them and click **Edit** in the GENERIC UI section of the navigation panel. Screen designer has WYSIWYG editor, XML and Controller tab to be able to see screen declaration and its Java controller.
 
- ![Standard screens for SparePart CRUD](./screenshots/blob/master/screenshots/18_CRUD_UI.png)
+ ![Standard screens for SparePart CRUD](./screenshots/18_CRUD_UI.png)
 
  8. Visual components that tightly work with data (tables, dropdowns, etc) are data-aware and connect to the database through datasources. Taking SparePart browser as an example, let’s have a look at data binding. Select the **sparepart-browse.xml** screen, click **Edit** and open the **Datasources** tab.
 Datasources use standard JPQL queries to load data. In our example the result list of this query will be automatically shown in the main table of the screen, as _**sparePartsDs**_ is set to the datasoure property of the table.
 
- ![SparePart Datasources tab](./screenshots/blob/master/screenshots/19_CRUD_UI.png)
+ ![SparePart Datasources tab](./screenshots/19_CRUD_UI.png)
 
 ## 4.2 Client CRUD UI
 
@@ -41,7 +41,7 @@ Datasources use standard JPQL queries to load data. In our example the result li
 
  4. Select **Entity editor**, keep the default values and click **Create**.
 
- ![Client CRUD UI](./screenshots/blob/master/screenshots/20_CRUD_UI.png)
+ ![Client CRUD UI](./screenshots/20_CRUD_UI.png)
 
 ## 4.3 Mechanic CRUD UI
 
@@ -54,7 +54,7 @@ Datasources use standard JPQL queries to load data. In our example the result li
  3. Mechanic differs from the entities we have just created UI for. It has relation to the system **User** entity, which is used in CUBA for security reasons. So, our datasource should load the **user** field along with the simple fields of the mechanic entity. For that purpose CUBA uses views - an XML description of what entity attributes should be loaded from the database.
 Click the **plus** button to create a new view and the **View designer screen** will appear
 
- ![Mechanic CRUD UI](./screenshots/blob/master/screenshots/21_CRUD_UI.png)
+ ![Mechanic CRUD UI](./screenshots/21_CRUD_UI.png)
  
  4. Studio has automatically generated the Name: mechanic-view, keep it as we will use it for both browser and editor
  
@@ -65,7 +65,7 @@ By default all screens use _local view for standard screen generation. It means 
 
  7. Click OK to save the view
 
- ![Mechanic view](./screenshots/blob/master/screenshots/22_CRUD_UI.png)
+ ![Mechanic view](./screenshots/22_CRUD_UI.png)
 
  8. Click **Create** to save the browser.
 
@@ -73,7 +73,7 @@ By default all screens use _local view for standard screen generation. It means 
  
  10. Click **Create** to save the editor.
 
- ![Create Mechanic editor](./screenshots/blob/master/screenshots/23_CRUD_UI.png)
+ ![Create Mechanic editor](./screenshots/23_CRUD_UI.png)
 
 ## 4.4 Order CRUD UI
 
@@ -93,7 +93,7 @@ By default all screens use _local view for standard screen generation. It means 
 
  7. Click **OK**
 
- ![Order UI](./screenshots/blob/master/screenshots/24_CRUD_UI.png)
+ ![Order UI](./screenshots/24_CRUD_UI.png)
 
  8. Click **Create** to save the browser.
 
